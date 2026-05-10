@@ -3,7 +3,7 @@
 画像を読み込み、本を折って模様を作る「ブックフォールディング」用の計算数値を算出するWebツールです。
 
 下記URLからご利用いただけます。
-https://cf958678.cloudfree.jp/book/
+https://cf958678.cloudfree.jp/book/book_folding.php
 
 ## 概要
 
